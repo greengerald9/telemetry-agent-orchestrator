@@ -1,0 +1,4 @@
+session_date,session_type,pod_id,duration_min,total_distance_km,hsr_m,max_speed_ms,sprints,accels,decels,step_balance_left_pct,step_balance_right_pct
+2026-10-22,GAMEDAY,POD-01,88.0,8.42,330,7.80,15,31,29,50,50
+2026-10-22,GAMEDAY,POD-02,91.0,7.95,285,8.30,12,40,55,51,49
+2026-10-22,GAMEDAY,POD-03,72.0,6.95,310,8.75,13,33,38,48,52
