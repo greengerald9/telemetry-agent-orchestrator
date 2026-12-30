@@ -1,0 +1,4 @@
+athlete_id,checkin_date,hrv_ms,resting_hr_bpm,sleep_hours,movement_screen_score,pain_reported
+ATH-01,2026-10-23,68,52,8.0,3,false
+ATH-02,2026-10-23,54,58,6.5,2,false
+ATH-03,2026-10-23,60,55,7.5,2,true
